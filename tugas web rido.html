@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Tabel Gabungan</title>
+
+    <style>
+        table{
+            width: 800px;
+            border-collapse: collapse;
+            text-align: center;
+            font-size: 20px;
+        }
+
+        td{
+            border: 2px solid gray;
+            padding: 10px;
+        }
+
+        .biru{
+            background-color: blue;
+            color: white;
+            font-style: italic;
+            height: 150px;
+        }
+
+        .merah{
+            background-color: red;
+            color: black;
+            font-weight: bold;
+        }
+
+        .orange{
+            background-color: orange;
+            font-weight: bold;
+        }
+
+        .hijau{
+            background-color: green;
+            color: black;
+            font-weight: bold;
+        }
+
+        .kuning{
+            background-color: yellow;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+<table>
+
+    <!-- BARIS 1 -->
+    <tr>
+        <td colspan="2">Jika</td>
+        <td colspan="2" class="merah">Kau</td>
+        <td>tak</td>
+        <td>tahu</td>
+    </tr>
+
+    <!-- BARIS 2 -->
+    <tr>
+        <td colspan="2" rowspan="5" class="biru">
+            you can do it, as always
+        </td>
+
+        <td colspan="3" class="orange">mau</td>
+        <td>kemana,</td>
+    </tr>
+
+    <!-- BARIS 3 -->
+    <tr>
+        <td>kau</td>
+        <td>tak</td>
+        <td>akan</td>
+        <td>kemana-</td>
+    </tr>
+
+    <!-- BARIS 4 -->
+    <tr>
+        <td colspan="3" class="hijau">mana</td>
+        <td rowspan="3" class="kuning">
+            bisa gagal
+        </td>
+    </tr>
+
+    <!-- BARIS 5 -->
+    <tr>
+        <td>yang</td>
+        <td><b>berencana</b></td>
+        <td>saja</td>
+    </tr>
+
+    <!-- BARIS 6 -->
+    <tr>
+        <td>apalagi</td>
+        <td>yang</td>
+        <td>tidak</td>
+    </tr>
+
+</table>
+
+</body>
+</html>
