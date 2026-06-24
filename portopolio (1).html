@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Portofolio M Rido</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background:#d9d9d9;
+}
+
+.container{
+    width:80%;
+    margin:20px auto;
+}
+
+/* Banner */
+.banner{
+    height:200px;
+    background:linear-gradient(to right,#1e3c72,#2a5298);
+    color:white;
+    text-align:center;
+    padding-top:50px;
+}
+
+.banner h1{
+    font-size:45px;
+}
+
+.banner p{
+    font-size:20px;
+}
+
+/* Konten */
+.content{
+    display:flex;
+    min-height:550px;
+}
+
+/* Menu */
+.menu{
+    width:30%;
+    background:#f4c430;
+    padding:25px;
+}
+
+.menu button{
+    width:100%;
+    padding:15px;
+    margin:10px 0;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:18px;
+    background:white;
+}
+
+.menu button:hover{
+    background:#1e3c72;
+    color:white;
+}
+
+/* Isi */
+.isi{
+    width:70%;
+    background:#6b2c2c;
+    color:white;
+    padding:25px;
+}
+
+.box{
+    display:none;
+}
+
+.box.active{
+    display:block;
+}
+
+.box h2{
+    color:#ffd700;
+    margin-bottom:15px;
+}
+
+.box p{
+    line-height:1.8;
+    text-align:justify;
+}
+
+/* Footer */
+.footer{
+    background:#008b8b;
+    color:white;
+    text-align:center;
+    padding:20px;
+    font-size:20px;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Banner -->
+    <div class="banner">
+        <h1>M RIDO</h1>
+        <p>Calon Dosen Profesional 5 Tahun Mendatang</p>
+    </div>
+
+    <div class="content">
+
+        <!-- Menu Kiri -->
+        <div class="menu">
+            <button onclick="tampil('profil')">Profil</button>
+            <button onclick="tampil('portofolio')">Portofolio 5 Tahun</button>
+            <button onclick="tampil('pendidikan')">Riwayat Pendidikan</button>
+            <button onclick="tampil('organisasi')">Riwayat Organisasi</button>
+            <button onclick="tampil('pekerjaan')">Riwayat Pekerjaan</button>
+            <button onclick="tampil('karya')">Karya Tulis/Produk</button>
+        </div>
+
+        <!-- Isi Kanan -->
+        <div class="isi">
+
+            <div id="profil" class="box active">
+                <h2>Profil</h2>
+                <p>
+                    Nama saya <b> M Rido</b>, seorang mahasiswa yang memiliki
+                    semangat untuk terus belajar, mengembangkan ilmu pengetahuan,
+                    serta memberikan manfaat kepada masyarakat melalui pendidikan.
+                </p>
+            </div>
+
+            <div id="portofolio" class="box">
+                <h2>Portofolio Diri 5 Tahun Mendatang</h2>
+                <p>
+                    Lima tahun dari sekarang, saya telah menyelesaikan pendidikan
+                    sarjana dan melanjutkan studi ke jenjang yang lebih tinggi
+                    untuk mendukung cita-cita menjadi seorang dosen.
+                </p>
+
+                <p>
+                    Saya memiliki kemampuan yang baik dalam bidang keilmuan yang
+                    saya pelajari, mampu melakukan penelitian, serta aktif dalam
+                    berbagai kegiatan akademik seperti seminar, pelatihan,
+                    dan kegiatan pengembangan diri.
+                </p>
+
+                <p>
+                    Sebagai seorang dosen, saya ingin mendidik dan membimbing
+                    mahasiswa agar menjadi generasi yang berilmu, berkarakter,
+                    dan mampu memberikan kontribusi bagi masyarakat.
+                </p>
+            </div>
+
+            <div id="pendidikan" class="box">
+                <h2>Riwayat Pendidikan</h2>
+                <p>
+                    • Sekolah Dasar (SD) <br>
+                    • Sekolah Menengah Pertama (SMP) <br>
+                    • Sekolah Menengah Atas (SMA) <br>
+                    • Perguruan Tinggi (S1) <br>
+                    • Melanjutkan pendidikan Magister (S2)
+                </p>
+            </div>
+
+            <div id="organisasi" class="box">
+                <h2>Riwayat Organisasi</h2>
+                <p>
+                    • Anggota Pramuka <br>
+                    • Aktif dalam kegiatan organisasi untuk meningkatkan
+                    kepemimpinan dan kemampuan berkomunikasi.
+                </p>
+            </div>
+
+            <div id="pekerjaan" class="box">
+                <h2>Riwayat Pekerjaan</h2>
+                <p>
+                    Memulai karier sebagai asisten pengajar dan terus
+                    mengembangkan kemampuan untuk menjadi seorang dosen
+                    yang profesional.
+                </p>
+            </div>
+
+            <div id="karya" class="box">
+                <h2>Karya Tulis / Produk</h2>
+                <p>
+                    • Artikel ilmiah dalam jurnal pendidikan <br>
+                    • Hasil penelitian di bidang ilmu pengetahuan <br>
+                    • Modul pembelajaran untuk membantu proses mengajar
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">
+        "Menuntut ilmu untuk diamalkan dan berbagi manfaat kepada sesama."
+    </div>
+
+</div>
+
+<script>
+function tampil(id){
+    let semua = document.querySelectorAll(".box");
+
+    semua.forEach(function(box){
+        box.classList.remove("active");
+    });
+
+    document.getElementById(id).classList.add("active");
+}
+</script>
+
+</body>
+</html>
